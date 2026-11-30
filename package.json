@@ -1,6 +1,6 @@
 {
   "name": "@runapi.ai/qwen-2-mcp",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "RunAPI Qwen 2 MCP server for image generation: create tasks, poll results, and check pricing across 2 model variants from Claude Code, Codex, Cursor, and VS Code.",
   "type": "module",
   "main": "dist/src/index.js",
@@ -55,8 +55,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.1",
-    "@runapi.ai/mcp-core": "0.6.1",
-    "zod": "^3.25.76"
+    "@runapi.ai/mcp-core": "0.8.0"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",

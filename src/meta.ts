@@ -1,5 +1,5 @@
 export const META = {
   name: "@runapi.ai/qwen-2-mcp",
-  version: "0.2.1",
+  version: "0.2.2",
   lineSlug: "qwen-2"
 } as const;
