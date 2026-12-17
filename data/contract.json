@@ -47,9 +47,6 @@
           "seed": {
             "type": "integer"
           },
-          "enable_safety_checker": {
-            "type": "boolean"
-          },
           "callback_url": {
             "type": "string"
           }
@@ -91,9 +88,6 @@
               "png",
               "jpeg"
             ]
-          },
-          "enable_safety_checker": {
-            "type": "boolean"
           },
           "callback_url": {
             "type": "string"
